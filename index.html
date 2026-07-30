@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG Telegram Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game">
+        <h1>⚔️ Мій Герой</h1>
+
+        <p>⭐ Рівень: <span id="level">1</span></p>
+        <p>❤️ Здоров'я: <span id="hp">100</span></p>
+        <p>⚔️ Сила: <span id="power">10</span></p>
+
+        <p>🪙 Монети: <span id="coins">0</span></p>
+
+        <h2>🎒 Інвентар</h2>
+        <p id="inventory">
+            Порожньо
+        </p>
+
+        <h2>⚔️ Екіпіровка</h2>
+        <p id="equipment">
+            Нічого не одягнено
+        </p>
+        <button onclick="equip()">Одягнути предмет</button>
+
+        <h2>🎁 Скриня</h2>
+        <p id="chest">
+            Закрита скриня
+        </p>
+
+        <button onclick="openChest()">
+            Відкрити скриню
+        </button>
+        
+        <h2>🗺️ Квести</h2>
+        <p id="quest">
+            Завдання: Перемогти ворога
+        </p>
+        <button onclick="completeQuest()">Виконати квест</button>
+
+        <h2>👹 Ворог</h2>
+        <p>❤️ HP ворога: <span id="enemyHp">50</span></p>
+
+        <button onclick="attack()">Атакувати</button>
+
+        <button onclick="attack()">Атакувати</button>
+        <button onclick="saveGame()">
+                💾 Зберегти гру
+        </button>
+
+<p id="message"></p>
+
+        <p id="message"></p>
+    </div>
+
+        <h2>🏆 Рейтинг</h2>
+
+<table>
+    <tr>
+        <th>Місце</th>
+        <th>Гравець</th>
+        <th>Рівень</th>
+    </tr>
+
+    <tr>
+        <td>🥇 1</td>
+        <td>Лицар</td>
+        <td>15</td>
+    </tr>
+
+    <tr>
+        <td>🥈 2</td>
+        <td>Маг</td>
+        <td>10</td>
+    </tr>
+
+    <tr>
+        <td>🥉 3</td>
+        <td>Воїн</td>
+        <td>5</td>
+    </tr>
+</table>
+<h2>📱 Telegram</h2>
+
+<p id="telegramUser">
+Гість
+</p>
+
+<button onclick="telegramLogin()">
+Увійти через Telegram
+</button>
+   
+   <h2>🛠️ Адмін-панель</h2>
+
+<input id="newQuest" placeholder="Новий квест">
+
+<button onclick="addQuest()">
+Додати квест
+</button>
+
+<p id="adminMessage"></p>
+
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
